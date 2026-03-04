@@ -1,0 +1,33 @@
+ System Flow (sitcom-themed Turing Test)
+
+
+                 Director (Judge)
+                        │
+                        ▼
+             Casting Manager (Controller)
+                        │
+        ┌───────────────┴───────────────┐
+        ▼                               ▼
+  Human Actor Module            AI Actor Module
+ (Emotional / Opinion-Based)     (Rule-Based / Factual)
+        │                               │
+        └───────────────┬───────────────┘
+                        ▼
+         Anonymous Responses (Actor A & B)
+                        │
+                        ▼
+         Director Makes Final Decision
+                        │
+                        ▼
+          Result Revealed (AI Pass / Fail)
+
+
+Example Interaction-
+
+Director: If you were late to work, what excuse would you give?
+Character A: Honestly? I'd probably blame traffic… even if I woke up late.
+Character B: Being late to work is typically caused by transportation delays or scheduling issues.
+Director: What makes a sitcom funny?
+Character A: Awkward situations and relatable characters make it hilarious.
+Character B: Sitcom humor often relies on situational irony and structured dialogue patterns.
+After several rounds, the Director selects Character A as the Human Actor.
